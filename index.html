@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Coffee Club | Where ritual meets craft</title>
+    <meta name="description" content="A premium coffee experience. Discover the art of the perfect brew with The Coffee Club.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+    }
+  }
+</script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">The Coffee Club</a>
+            <div class="nav-links">
+                <a href="#" class="nav-item">Home</a>
+                <a href="#login" class="nav-item login-btn">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="fade-in">The Coffee Club</h1>
+                <p class="subtext fade-in-delayed">Where ritual meets craft.</p>
+            </div>
+            <div class="hero-visual" id="canvas-container">
+                <!-- Three.js Canvas will be injected here -->
+            </div>
+            <div class="scroll-hint">Scroll to explore</div>
+        </section>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
